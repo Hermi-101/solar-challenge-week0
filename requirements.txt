@@ -36,6 +36,8 @@ PyYAML==6.0.2
 referencing==0.37.0
 requests==2.32.4
 rpds-py==0.28.0
+scipy
+seaborn
 six==1.16.0
 smmap==5.0.2
 streamlit==1.51.0
